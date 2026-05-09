@@ -1,0 +1,12 @@
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\bin\Debug\project.exe.config
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\bin\Debug\project.exe
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\bin\Debug\project.pdb
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\obj\Debug\project.csproj.AssemblyReference.cache
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\obj\Debug\project.Form1.resources
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\obj\Debug\project.Form2.resources
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\obj\Debug\project.Properties.Resources.resources
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\obj\Debug\project.csproj.GenerateResource.cache
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\obj\Debug\project.csproj.CoreCompileInputs.cache
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\obj\Debug\project.exe
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\obj\Debug\project.pdb
+C:\Users\EYLÜL POLAT\Desktop\c#\project\project\obj\Debug\project.Form3.resources
